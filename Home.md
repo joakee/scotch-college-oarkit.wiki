@@ -9,4 +9,4 @@ The code is documented now!  Here it is!
 
 
 # Other
-[Client Server Communication Protocol (CSCP)](http://github.com/QuickRecon/ScotchOARKit/wiki/Client-Server-Communication-Protocol)
+[Client Server Communication Protocol (LEMUR)](http://github.com/QuickRecon/ScotchOARKit/wiki/Client-Server-Communication-Protocol-(LEMUR))
