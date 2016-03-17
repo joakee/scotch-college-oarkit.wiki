@@ -5,7 +5,7 @@ The CSCDP (Client-Server Communication Data Protocol) is responsible for carryin
 After its preceding flag, a game controller command is made up of two parts, a string of six hexadecimal digits and a string of twelve 0s and 1s.  The hexadecimal digits are used to indicate the positions of each axis on the game controller and the 0s and 1s are used to send button positions.
 
 ### Gamepad Axis
-This section consists of 6 hexadecimal digits, each representing one of the gamepad axes.  Axis values are mapped as follows: -100% (down/left) - +100% (up/right) is mapped to 0 (down/left) - 7 (up/right).  The axes are communicated as follows:
+This section consists of 6 hexadecimal digits, each representing one of the gamepad axes.  Axis values are mapped as follows: -100% (down/left) - +100% (up/right) is mapped to 0 (down/left) - 7 (up/right).  The axes are communicated as follows:  
 1 - LeftX  
 2 - LeftY  
 3 - RightX  
