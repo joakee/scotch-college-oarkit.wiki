@@ -18,19 +18,19 @@ This section consists of 6 hexadecimal digits, each representing one of the game
 1 = True = Button pressed  
 
 The values are stored as follows:  
-1 Square  
-2 X  
-3 Circle  
-4 Triangle  
-5 L1  
-6 R1  
-7 L2  
-8 R2  
-9 Select  
-10 Start  
-11 LeftClick  
-12 RightClick  
-13 (Home) - Excluded from protocol  
+1 - Square  
+2 - X  
+3 - Circle  
+4 - Triangle  
+5 - L1  
+6 - R1  
+7 - L2  
+8 - R2  
+9 - Select  
+10 - Start  
+11 - LeftClick  
+12 - RightClick  
+13 - (Home) - Excluded from protocol  
 
 ## Manual Command
 
