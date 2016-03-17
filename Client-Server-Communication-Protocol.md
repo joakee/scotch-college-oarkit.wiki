@@ -1,5 +1,5 @@
 # Overview
-The CSCDP (Client-Server Communication Data Protocol) is responsible for carrying game controller state information from the client to the server, where it is interpreted.  There are four main classes of command, each designated by a different preceding flag: game controller (G), manual command (M), system command (X), and other (No Flag).
+The CSCP (Client-Server Communication Protocol) is responsible for carrying game controller state information from the client to the server, where it is interpreted.  There are four main classes of command, each designated by a different preceding flag: game controller (G), manual command (M), system command (X), and other (No Flag).
 
 ## Game Controller
 After its preceding flag, a game controller command is made up of two parts, a string of six hexadecimal digits and a string of twelve 0s and 1s.  The hexadecimal digits are used to indicate the positions of each axis on the game controller and the 0s and 1s are used to send button positions.
