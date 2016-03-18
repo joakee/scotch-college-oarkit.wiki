@@ -2,7 +2,7 @@ The code is documented now!  Here it is!
 
 
 # Client
-<Client documentation goes here>
+[Setup](https://github.com/QuickRecon/ScotchOARKit/wiki/Set-Up-Of-IntelliJ-IDEA)
 
 # Server
 <Server documentation goes here>
