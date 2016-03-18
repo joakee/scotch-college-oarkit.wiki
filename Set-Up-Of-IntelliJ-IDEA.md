@@ -7,6 +7,7 @@
 ***
 
 ### Cloning
+
 ## IDEA
 1. Open IDEA and go to Clone from Version Control
 2. Select GitHub and Sign in
