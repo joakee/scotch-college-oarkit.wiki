@@ -6,7 +6,7 @@
 
 ***
 
-### Cloning
+# Cloning
 
 ## IDEA
 1. Open IDEA and go to Clone from Version Control
