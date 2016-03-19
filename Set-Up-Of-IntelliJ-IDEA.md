@@ -1,4 +1,4 @@
-### Requirements
+# Requirements
 
 * Java 8
 * Python **2.7**
@@ -18,7 +18,7 @@ Make a new directory and go git clone https://github.com/QuickRecon/ScotchOARKit
 
 ***
 
-### Start up of new project
+# Start up of new project
 1. IDEA will ask for auto import of Maven. Click auto import
 2. It will ask you to install a python module and restart select yes
 3. Whilst the python module is download go up to the top right and select project settings
@@ -29,7 +29,7 @@ Make a new directory and go git clone https://github.com/QuickRecon/ScotchOARKit
 
 ***
 
-### Set builds
+# Set builds
 1. At the top you should see a grayed out play button and next to it a down icon. Click down icon then edit configurations
 2. In here click the add button -> Maven
 3. In "command line" add clean generate-resources compile package
@@ -43,5 +43,5 @@ Make a new directory and go git clone https://github.com/QuickRecon/ScotchOARKit
 
 ***
 
-### Queries
+# Queries
 Don't be afraid to post a issue up about the issue or if you know my email/name then send me something or see me during the day
