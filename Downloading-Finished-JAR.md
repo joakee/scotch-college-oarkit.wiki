@@ -1,5 +1,5 @@
 # Info
-We are using a fat jar system that has all libraries and natives included making it easier to run. This may cause some minor issues in some platforms (mostly Linux) that we are not full support on the client side but the server side is supported
+We are using a fat jar system that has all libraries and natives included making it easier to run. This may cause some minor issues in some platforms (mostly Linux) that we are not full support on the client side but the server side is supported. If you want stable versions then download from the release page on GitHub 
 
 # Server
 ## Auto run on startup
