@@ -14,4 +14,4 @@ Download the [jar](http://jenkins.zenoton.com/jenkins/job/ScotchOARKit/lastSucce
 #Client
 Download the [jar](http://jenkins.zenoton.com/jenkins/job/ScotchOARKit/lastSuccessfulBuild/artifact/target/OARKit.jar/) and run java -jar "jar name". 
 #Queries
-If you have any problems please post the **full** log on an issue and if the client is on Linux please add the tag Linux. We do not full support the **client **on Linux
+If you have any problems please post the **full** log on an issue and if the client is on Linux please add the tag Linux. We do not full support the **client** on Linux
