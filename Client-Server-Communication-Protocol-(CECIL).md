@@ -42,5 +42,5 @@ System commands are used to control the server.  These commands will facilitate 
 ## Other
 Commands classified as 'other' do not have a special flag.  These are special commands used to initiate import actions such as stopping the server.  Below is a list of existing commands:
 
-STOPSERVER - Stops the server, does not restart
+STOPSERVER - Stops the server, does not restart  
 E-STOP - Initiates an emergency stop of all servos.  This is provides a redundant command to the manual emergency shutdown command.
