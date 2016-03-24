@@ -6,6 +6,7 @@ After its preceding flag, a game controller command is made up of two parts, a s
 
 ### Gamepad Axis
 This section consists of 6 hexadecimal digits, each representing one of the gamepad axes.  Axis values are mapped as follows: -100% (down/left) - +100% (up/right) is mapped to 0 (down/left) - 7 (up/right).  The axes are communicated as follows:  
+
 1 - LeftX  
 2 - LeftY  
 3 - RightX  
@@ -33,7 +34,13 @@ The values are stored as follows:
 13 - (Home) - Excluded from protocol  
 
 ## Manual Command
+Manual commands are used to provide manual control of what would normally be handled automatically.  This includes manual servo control, emergency shutdowns, and other specialty commands.
 
 ## System Command
+System commands are used to control the server.  These commands will facilitate restarts of the server as well as manual intervention when handling errors.
 
 ## Other
+Commands classified as 'other' do not have a special flag.  These are special commands used to initiate import actions such as stopping the server.  Below is a list of existing commands:
+
+STOPSERVER - Stops the server, does not restart
+E-STOP - Initiates an emergency stop of all servos.  This is provides a redundant command to the manual emergency shutdown command.
