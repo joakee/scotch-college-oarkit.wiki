@@ -3,6 +3,7 @@ The code is documented now!  Here it is!
 
 # Client
 [Setup](https://github.com/QuickRecon/ScotchOARKit/wiki/Set-Up-Of-IntelliJ-IDEA)
+[Console Commands](https://github.com/QuickRecon/ScotchOARKit/wiki/Console-Commands)
 
 # Server
 <Server documentation goes here>
