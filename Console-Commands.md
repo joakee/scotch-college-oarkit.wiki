@@ -1,14 +1,12 @@
-#Console Commands
-
 This documents the commands that can be entered into the console on the client.
 
-## Server Commands
+# Server Commands
 
 These commands are sent to the robot via the [Client Server Communication Protocol (CECIL)](https://github.com/QuickRecon/ScotchOARKit/wiki/Client-Server-Communication-Protocol-%28CECIL%29)
 
-### Echo Command
+## Echo Command
 The echo command prints the argument in the server log. It can be invoked with `echo` or `print` and takes one argument.
-#### Example
+### Example
 Console: 
 ```
 print hi
@@ -22,10 +20,10 @@ Server log:
 Command Recieved:Ehi 
 hi
 ```
-### Game Controller
+## Game Controller
 The Game Controller command is used to send gamepad data to the robot and the commands are formated in accordance with the documentation found at [Client Server Communication Protocol (CECIL)](https://github.com/QuickRecon/ScotchOARKit/wiki/Client-Server-Communication-Protocol-%28CECIL%29). It can be invoked with `gamecontroller` and takes one argument. 
 
-#### Example
+### Example
 Console:
 ```
 gamecontroller FFFFFF0000000000
