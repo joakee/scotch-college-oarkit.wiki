@@ -13,7 +13,7 @@
 2. Select GitHub and Sign in
 3. From the drop down select this repo if you have already contributed to it or are watching/star
 
-## Command Line - NOT RECOMMEND!
+## Command Line - NOT RECOMMENDED!
 Make a new directory and go git clone https://github.com/QuickRecon/ScotchOARKit.git
 
 ***
